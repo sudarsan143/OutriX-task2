@@ -1,0 +1,5 @@
+step 1 - go to cmd 
+
+step 2 - paste this command "pip install cryptography"
+
+step 3 - python gui_crypto_tool.py
